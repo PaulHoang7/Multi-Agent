@@ -1,0 +1,26 @@
+# Core agent stack (LangChain v1)
+langchain==1.2.6
+langchain-core==1.2.7
+langgraph==1.0.6
+langgraph-supervisor==0.0.31
+
+# Gemini integration
+langchain-google-genai==4.2.0
+
+# (Optional) Tavily tool
+langchain-tavily==0.2.16
+
+# App / utilities
+gradio>=4.0.0
+python-dotenv>=1.0.0
+pillow>=10.0.0
+requests>=2.31.0
+
+# Vision
+ultralytics>=8.0.0
+
+# Research
+arxiv>=2.1.0
+
+# Avoid python-magic on Windows unless you really need it
+# python-magic-bin; platform_system=="Windows"
